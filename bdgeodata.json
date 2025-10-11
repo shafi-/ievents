@@ -1,0 +1,312 @@
+{
+    "Dhaka": {
+        "lat": 23.8103, "lng": 90.4125,
+        "districts": {
+            "Dhaka": {
+                "lat": 23.7104, "lng": 90.4074,
+                "upazilas": {
+                    "Dhanmondi": { "lat": 23.7461, "lng": 90.3742
+                    },
+                    "Gulshan": { "lat": 23.7808, "lng": 90.4176
+                    },
+                    "Mirpur": { "lat": 23.8223, "lng": 90.3654
+                    },
+                    "Mohammadpur": { "lat": 23.7679, "lng": 90.3564
+                    },
+                    "Uttara": { "lat": 23.8759, "lng": 90.3795
+                    }
+                }
+            },
+            "Gazipur": {
+                "lat": 24.0022, "lng": 90.4264,
+                "upazilas": {
+                    "Gazipur Sadar": { "lat": 24.0022, "lng": 90.4264
+                    },
+                    "Kaliakair": { "lat": 24.0744, "lng": 90.2172
+                    },
+                    "Kapasia": { "lat": 24.4833, "lng": 90.6500
+                    }
+                }
+            },
+            "Narayanganj": {
+                "lat": 23.6238, "lng": 90.5000,
+                "upazilas": {
+                    "Narayanganj Sadar": { "lat": 23.6238, "lng": 90.5000
+                    },
+                    "Rupganj": { "lat": 23.7500, "lng": 90.5167
+                    },
+                    "Sonargaon": { "lat": 23.6500, "lng": 90.6167
+                    }
+                }
+            }
+        }
+    },
+    "Chattogram": {
+        "lat": 22.3569, "lng": 91.7832,
+        "districts": {
+            "Chattogram": {
+                "lat": 22.3569, "lng": 91.7832,
+                "upazilas": {
+                    "Kotwali": { "lat": 22.3569, "lng": 91.7832
+                    },
+                    "Panchlaish": { "lat": 22.3475, "lng": 91.8123
+                    },
+                    "Halishahar": { "lat": 22.3792, "lng": 91.8080
+                    },
+                    "Chandgaon": { "lat": 22.3300, "lng": 91.8167
+                    }
+                }
+            },
+            "Cox\"s Bazar": {
+                "lat": 21.4272, "lng": 92.0058,
+                "upazilas": {
+                    "Cox\"s Bazar Sadar": { "lat": 21.4272, "lng": 92.0058
+                    },
+                    "Chakaria": { "lat": 21.8833, "lng": 92.0167
+                    },
+                    "Teknaf": { "lat": 20.8667, "lng": 92.3000
+                    }
+                }
+            },
+            "Comilla": {
+                "lat": 23.4607, "lng": 91.1809,
+                "upazilas": {
+                    "Comilla Sadar": { "lat": 23.4607, "lng": 91.1809
+                    },
+                    "Chandina": { "lat": 23.2500, "lng": 91.1500
+                    },
+                    "Muradnagar": { "lat": 23.5833, "lng": 91.1000
+                    }
+                }
+            }
+        }
+    },
+    "Rajshahi": {
+        "lat": 24.3745, "lng": 88.6042,
+        "districts": {
+            "Rajshahi": {
+                "lat": 24.3745, "lng": 88.6042,
+                "upazilas": {
+                    "Rajshahi Sadar": { "lat": 24.3745, "lng": 88.6042
+                    },
+                    "Puthia": { "lat": 24.3667, "lng": 88.8333
+                    },
+                    "Godagari": { "lat": 24.4667, "lng": 88.3333
+                    }
+                }
+            },
+            "Bogura": {
+                "lat": 24.8465, "lng": 89.3770,
+                "upazilas": {
+                    "Bogura Sadar": { "lat": 24.8465, "lng": 89.3770
+                    },
+                    "Sherpur": { "lat": 25.0167, "lng": 89.4167
+                    },
+                    "Shibganj": { "lat": 25.0000, "lng": 89.3333
+                    }
+                }
+            },
+            "Pabna": {
+                "lat": 24.0064, "lng": 89.2372,
+                "upazilas": {
+                    "Pabna Sadar": { "lat": 24.0064, "lng": 89.2372
+                    },
+                    "Ishwardi": { "lat": 24.1333, "lng": 89.0500
+                    },
+                    "Bera": { "lat": 24.0833, "lng": 89.6333
+                    }
+                }
+            }
+        }
+    },
+    "Khulna": {
+        "lat": 22.8456, "lng": 89.5403,
+        "districts": {
+            "Khulna": {
+                "lat": 22.8456, "lng": 89.5403,
+                "upazilas": {
+                    "Khulna Sadar": { "lat": 22.8456, "lng": 89.5403
+                    },
+                    "Sonadanga": { "lat": 22.8167, "lng": 89.5500
+                    },
+                    "Daulatpur": { "lat": 22.9000, "lng": 89.5167
+                    }
+                }
+            },
+            "Jessore": {
+                "lat": 23.1697, "lng": 89.2072,
+                "upazilas": {
+                    "Jessore Sadar": { "lat": 23.1697, "lng": 89.2072
+                    },
+                    "Jhikargachha": { "lat": 23.1000, "lng": 89.1000
+                    },
+                    "Sharsha": { "lat": 23.0500, "lng": 89.1000
+                    }
+                }
+            },
+            "Satkhira": {
+                "lat": 22.3155, "lng": 89.0696,
+                "upazilas": {
+                    "Satkhira Sadar": { "lat": 22.3155, "lng": 89.0696
+                    },
+                    "Kaliganj": { "lat": 22.4667, "lng": 89.1333
+                    },
+                    "Shyamnagar": { "lat": 22.3333, "lng": 89.1167
+                    }
+                }
+            }
+        }
+    },
+    "Barishal": {
+        "lat": 22.7010, "lng": 90.3535,
+        "districts": {
+            "Barishal": {
+                "lat": 22.7010, "lng": 90.3535,
+                "upazilas": {
+                    "Barishal Sadar": { "lat": 22.7010, "lng": 90.3535
+                    },
+                    "Gaurnadi": { "lat": 22.9667, "lng": 90.2167
+                    },
+                    "Bakerganj": { "lat": 22.5667, "lng": 90.1833
+                    }
+                }
+            },
+            "Patuakhali": {
+                "lat": 22.3596, "lng": 90.3298,
+                "upazilas": {
+                    "Patuakhali Sadar": { "lat": 22.3596, "lng": 90.3298
+                    },
+                    "Dumki": { "lat": 22.5333, "lng": 90.4167
+                    },
+                    "Galachipa": { "lat": 22.1667, "lng": 90.4000
+                    }
+                }
+            },
+            "Bhola": {
+                "lat": 22.6859, "lng": 90.6482,
+                "upazilas": {
+                    "Bhola Sadar": { "lat": 22.6859, "lng": 90.6482
+                    },
+                    "Burhanuddin": { "lat": 22.4833, "lng": 90.7333
+                    },
+                    "Char Fasson": { "lat": 22.2167, "lng": 90.6500
+                    }
+                }
+            }
+        }
+    },
+    "Sylhet": {
+        "lat": 24.8949, "lng": 91.8687,
+        "districts": {
+            "Sylhet": {
+                "lat": 24.8949, "lng": 91.8687,
+                "upazilas": {
+                    "Sylhet Sadar": { "lat": 24.8949, "lng": 91.8687
+                    },
+                    "Jalalabad": { "lat": 24.9000, "lng": 91.8833
+                    },
+                    "Companiganj": { "lat": 24.7667, "lng": 91.9667
+                    }
+                }
+            },
+            "Moulvibazar": {
+                "lat": 24.4820, "lng": 91.7774,
+                "upazilas": {
+                    "Moulvibazar Sadar": { "lat": 24.4820, "lng": 91.7774
+                    },
+                    "Sreemangal": { "lat": 24.3000, "lng": 91.7333
+                    },
+                    "Kulaura": { "lat": 24.4833, "lng": 92.0500
+                    }
+                }
+            },
+            "Habiganj": {
+                "lat": 24.3745, "lng": 91.4155,
+                "upazilas": {
+                    "Habiganj Sadar": { "lat": 24.3745, "lng": 91.4155
+                    },
+                    "Nabiganj": { "lat": 24.5833, "lng": 91.4167
+                    },
+                    "Bahubal": { "lat": 24.3667, "lng": 91.2500
+                    }
+                }
+            }
+        }
+    },
+    "Rangpur": {
+        "lat": 25.7439, "lng": 89.2752,
+        "districts": {
+            "Rangpur": {
+                "lat": 25.7439, "lng": 89.2752,
+                "upazilas": {
+                    "Rangpur Sadar": { "lat": 25.7439, "lng": 89.2752
+                    },
+                    "Gangachara": { "lat": 25.8000, "lng": 89.2000
+                    },
+                    "Mithapukur": { "lat": 25.5333, "lng": 89.2667
+                    }
+                }
+            },
+            "Dinajpur": {
+                "lat": 25.6217, "lng": 88.6354,
+                "upazilas": {
+                    "Dinajpur Sadar": { "lat": 25.6217, "lng": 88.6354
+                    },
+                    "Birampur": { "lat": 25.3333, "lng": 88.9833
+                    },
+                    "Khansama": { "lat": 25.7833, "lng": 88.6167
+                    }
+                }
+            },
+            "Kurigram": {
+                "lat": 25.8072, "lng": 89.6361,
+                "upazilas": {
+                    "Kurigram Sadar": { "lat": 25.8072, "lng": 89.6361
+                    },
+                    "Ulipur": { "lat": 25.6667, "lng": 89.6500
+                    },
+                    "Nageshwari": { "lat": 25.9667, "lng": 89.6833
+                    }
+                }
+            }
+        }
+    },
+    "Mymensingh": {
+        "lat": 24.7471, "lng": 90.4203,
+        "districts": {
+            "Mymensingh": {
+                "lat": 24.7471, "lng": 90.4203,
+                "upazilas": {
+                    "Mymensingh Sadar": { "lat": 24.7471, "lng": 90.4203
+                    },
+                    "Muktagachha": { "lat": 24.7667, "lng": 90.2667
+                    },
+                    "Trishal": { "lat": 24.5833, "lng": 90.4000
+                    }
+                }
+            },
+            "Jamalpur": {
+                "lat": 24.9375, "lng": 89.9403,
+                "upazilas": {
+                    "Jamalpur Sadar": { "lat": 24.9375, "lng": 89.9403
+                    },
+                    "Melandaha": { "lat": 24.7833, "lng": 89.8167
+                    },
+                    "Dewanganj": { "lat": 25.0167, "lng": 89.7667
+                    }
+                }
+            },
+            "Netrokona": {
+                "lat": 24.8103, "lng": 90.7274,
+                "upazilas": {
+                    "Netrokona Sadar": { "lat": 24.8103, "lng": 90.7274
+                    },
+                    "Durgapur": { "lat": 24.7500, "lng": 90.6500
+                    },
+                    "Kendua": { "lat": 24.9333, "lng": 90.7167
+                    }
+                }
+            }
+        }
+    }
+}
