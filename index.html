@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reading Circles Bangladesh</title>
+    <title>Dawah Programs Bangladesh</title>
     <script src="https://cdn.jsdelivr.net/npm/vue@3/dist/vue.global.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -35,29 +35,24 @@
         <!-- Header -->
         <header class="bg-emerald-600 text-white shadow-lg">
             <div class="container mx-auto px-4 py-6">
-                <h1 class="text-3xl font-bold">📚 Reading Circles Bangladesh</h1>
-                <p class="text-emerald-100 mt-2">Connect with book lovers in your area</p>
+                <h1 class="text-2xl md:text-3xl font-bold">📚 Dawah Programs</h1>
+                <p class="text-emerald-100 mt-2">Find the dawah program you heart is longing for</p>
             </div>
         </header>
 
         <!-- Navigation Tabs -->
         <div class="bg-white shadow">
-            <div class="container mx-auto px-4">
+            <div class="container mx-auto px-2 md:px-4">
                 <nav class="flex space-x-8">
                     <button @click="activeTab = 'browse'" 
                             :class="activeTab === 'browse' ? 'border-emerald-600 text-emerald-600' : 'border-transparent text-gray-500 hover:text-gray-700'"
                             class="py-4 px-1 border-b-2 font-medium text-sm">
-                        Browse Circles
-                    </button>
-                    <button @click="activeTab = 'map'" 
-                            :class="activeTab === 'map' ? 'border-emerald-600 text-emerald-600' : 'border-transparent text-gray-500 hover:text-gray-700'"
-                            class="py-4 px-1 border-b-2 font-medium text-sm">
-                        Map View
+                        Browse Programs
                     </button>
                     <button @click="activeTab = 'submit'" 
                             :class="activeTab === 'submit' ? 'border-emerald-600 text-emerald-600' : 'border-transparent text-gray-500 hover:text-gray-700'"
                             class="py-4 px-1 border-b-2 font-medium text-sm">
-                        Submit Circle
+                        Submit New
                     </button>
                 </nav>
             </div>
@@ -85,8 +80,14 @@
                 </div>
             </div>
 
+            <div class="flex justify-end">
+                <button @click="toggleViewMode" class="py-4 px-1 border-b-2 font-medium text-sm border-transparent text-gray-500 hover:text-gray-700">
+                    {{ viewMode === 'map' ? 'View In List' : 'View In Map' }}
+                </button>
+            </div>
+
             <!-- Circles List -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div v-if="viewMode === 'list'" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <div v-for="circle in filteredCircles" :key="circle.id" class="bg-white rounded-lg shadow hover:shadow-lg transition p-6">
                     <h3 class="text-xl font-bold text-emerald-600 mb-2">{{ circle.name }}</h3>
                     <div class="space-y-2 text-sm text-gray-600 mb-4">
@@ -98,22 +99,21 @@
                     <div class="flex space-x-2">
                         <a :href="`mailto:${circle.contact}`" class="text-emerald-600 hover:text-emerald-800 text-sm font-medium">Contact</a>
                         <span class="text-gray-300">|</span>
-                        <a v-if="circle.lat && circle.lng" :href="`https://www.google.com/maps?q=${circle.lat},${circle.lng}`" target="_blank" class="text-emerald-600 hover:text-emerald-800 text-sm font-medium">Navigate</a>
+                        <a v-if="circle.lat && circle.lng" :href="getDirectionLink(circle)" target="_blank" class="text-emerald-600 hover:text-emerald-800 text-sm font-medium">Navigate</a>
                     </div>
                 </div>
                 <div v-if="filteredCircles.length === 0" class="col-span-full text-center py-12 text-gray-500">
                     No reading circles found. Try adjusting your filters.
                 </div>
             </div>
-        </div>
 
-        <!-- Map Tab -->
-        <div v-if="activeTab === 'map'" class="container mx-auto md:px-4 py-8">
-            <div class="bg-white rounded-lg shadow p-4">
-                <div id="map" class="w-full h-96 rounded"></div>
-            </div>
-            <div class="mt-4 text-sm text-gray-600">
-                Click on markers to view circle details
+            <div v-if="viewMode === 'map'">
+                <div class="bg-white rounded-lg shadow p-4">
+                    <div id="map" class="w-full h-96 rounded"></div>
+                </div>
+                <div class="mt-4 text-sm text-gray-600">
+                    Click on markers to view circle details
+                </div>
             </div>
         </div>
 
@@ -242,6 +242,7 @@
         createApp({
             data() {
                 return {
+                    viewMode: 'list', // 'list' or 'map'
                     activeTab: 'browse',
                     circles: [],
                     fuse: null,
@@ -504,6 +505,9 @@
                         });
                     }
                 },
+                toggleViewMode() {
+                    this.viewMode = this.viewMode === 'list' ? 'map' : 'list';
+                },
                 toggleFullscreenMap() {
                     this.isMapFullscreen = !this.isMapFullscreen;
                     this.$nextTick(() => {
@@ -581,7 +585,7 @@
                         this.map.remove();
                     }
                     
-                    this.map = L.map('map').setView([23.8103, 90.4125], 7);
+                    this.map = L.map('map').setView([23.8103, 90.4125], 9);
                     
                     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
                         attribution: '© OpenStreetMap contributors'
@@ -600,17 +604,20 @@
                                 <strong>${circle.name}</strong><br>
                                 ${circle.area}, ${circle.upazila}<br>
                                 ${circle.meetingTime}<br>
-                                <a href="mailto:${circle.contact}">Contact</a> | 
-                                <a href="https://www.google.com/maps?q=${circle.lat},${circle.lng}" target="_blank">Navigate</a>
+                                <a href="mailto:${circle.contact}" target="_blank">Contact</a> | 
+                                <a href="${this.getDirectionLink(circle)}" target="_blank">Navigate</a>
                             `);
                             this.markers.push(marker);
                         }
                     });
+                },
+                getDirectionLink(circle) {
+                    return `https://www.google.com/maps/dir//${circle.lat},${circle.lng}/@${circle.lat},${circle.lng},20z`;
                 }
             },
             watch: {
-                activeTab(newTab) {
-                    if (newTab === 'map') {
+                viewMode(newViewMode) {
+                    if (newViewMode === 'map') {
                         this.$nextTick(() => {
                             this.initMap();
                         });
